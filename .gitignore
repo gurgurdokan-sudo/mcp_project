@@ -1,0 +1,19 @@
+# 社内文書・索引DB
+*.pdf
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-*
+
+# 環境変数・認証情報
+.env
+.env.*
+!.env.example
+credentials.json
+service-account*.json
+
+# Python生成物
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
